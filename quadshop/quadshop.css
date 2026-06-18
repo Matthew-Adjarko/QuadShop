@@ -1,0 +1,570 @@
+body {
+    background-color: rgb(237, 237, 237);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+li {
+    list-style: none;
+    text-decoration: none;
+    display: inline;
+    margin-left: 30px;
+    margin-right: 30px;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: grey;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    border-radius: 30px;
+}
+
+.shop-title {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    margin-right: 10px;
+}
+
+i {
+    margin: 10px;
+    color: rgb(255, 255, 255);
+}
+
+.icons {
+    display: flex;
+}
+
+input {
+    outline: none;
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 20px;
+}
+
+.homepage {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.shopping-image {
+    width: 500px;
+    margin-left: 100px;
+    mix-blend-mode: multiply;
+}
+
+.welcome-text {
+    margin-top: 100px;
+}
+
+span {
+    color: red;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 60px;
+}
+
+
+
+.description {
+    width: 800px;
+    margin-top: -20px;
+    font-size: 20px;
+}
+
+.shop-btn {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: none;
+    background-color: red;
+    color: white;
+    border-radius: 30px;
+}
+
+.shop-btn:hover {
+    opacity: 0.8;
+}
+
+
+.reasons-to-choose {
+    width: 100%;
+    height: 400px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.delivery,
+.time,
+.money {
+    margin: 100px;
+    justify-content: center;
+    text-align: center;
+}
+
+
+.black-image {
+    /* mix-blend-mode: multiply; */
+    box-shadow: 0px 0px 20px rgb(197, 195, 195);
+    border-radius: 10px;
+    padding: 30px;
+    background-color: white;
+}
+
+.message {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(0, 0, 0);
+    width: 190px;
+    font-size: 18px;
+}
+
+.collection {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 60px;
+    margin-top: 150px;
+    text-align: center;
+}
+
+.men {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    text-align: center;
+}
+
+
+.men-cloths-1 {
+    display: flex;
+    justify-content: center;
+}
+
+.c1,
+.c2,
+.c3 {
+    margin: 40px;
+    width: 400px;
+    height: 400px;
+    background-color: rgb(178, 177, 177);
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgb(192, 192, 192);
+    position: relative;
+
+    
+}
+
+.men-cloths-2 {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.c4,
+.c5,
+.c6 {
+    margin: 40px;
+    width: 400px;
+    height: 400px;
+    background-color: rgb(178, 177, 177);
+    border-radius: 20px;
+    position: relative;
+    box-shadow: 0px 0px 10px rgb(192, 192, 192);
+
+
+}
+
+.b1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.cloth-price {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.cloth-name {
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+
+}
+
+
+
+.cloth-description {
+    display: flex;
+    justify-content: space-between;    
+    padding: 10px 8px;
+    /* position: absolute;
+    bottom: 10px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: white; */
+}
+
+
+
+
+.women {
+    margin-top: 180px;
+    text-align: center;
+    font-size: 30px;
+}
+
+
+.women-cloths-1 {
+    display: flex;
+    justify-content: center;
+}
+
+.c1,
+.c2,
+.c3 {
+    margin: 40px;
+    width: 400px;
+    height: 400px;
+    background-color: rgb(178, 177, 177);
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgb(192, 192, 192);
+
+}
+
+.women-cloths-2 {
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.c4,
+.c5,
+.c6 {
+    margin: 40px;
+    width: 400px;
+    height: 400px;
+    background-color: rgb(178, 177, 177);
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgb(192, 192, 192);
+
+
+}
+
+.b1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.cloth-btn {
+    background-color: red;
+    border: none;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 40px;
+    width: 150px;
+    border-radius: 30px;
+}
+
+.cloth-btn:hover {
+    opacity: 0.9;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cloth-btn:active {
+    background-color: black;
+}
+
+.about-us {
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 120px;
+    justify-content: center;
+    display: flex;
+}
+
+.about-message {
+    width: 1200px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.values {
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 200px;
+}
+
+.mission-header {
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mission-message {
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 21px;
+    width: 340px;
+    background-color: rgb(215, 215, 215);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.vision-header {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+}
+
+.vision-message {
+    justify-content: center;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 21px;
+    width: 250px;
+    background-color: rgb(215, 215, 215);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.why-buy-from-us {
+    margin-top: 70px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.reason-header {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+}
+
+.reason {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.2s ease-in;
+
+}
+
+.reason:hover {
+    background-color: rgb(167, 27, 27);    
+    cursor: pointer;
+    color: white;
+    transform: translateY(-10px);
+}
+
+
+
+.contact {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    margin-top: 50px;
+}
+
+.contact-form   {
+    display: flex;
+    justify-content: center;
+}
+
+.contact-info {
+    border-radius: 20px;
+    width: 300px;
+    height: 420px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 0px 10px rgb(211, 210, 210);
+    margin: 20px; 
+}
+
+.contact-input {
+    border-radius: 20px;
+    width: 600px;
+    height: 450px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 0px 10px rgb(211, 210, 210);
+    margin: 20px;
+}
+
+.contact-header {
+    margin-top: 30px;
+    padding-left: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.contact-message {
+    margin-top: -20px;
+    padding-left: 20px;
+    padding-right: 10px;
+    font-size: 12px;
+    font-weight: lighter;
+}
+
+.phone-number {
+    margin-top: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    padding-left: 20px;
+}
+
+.number {
+    font-size: 12px;
+    margin-top: -10px;
+    padding-left: 20px;
+}
+
+.email {
+    margin-top: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    padding-left: 20px;
+}
+
+.email-address {
+    font-size: 12px;
+    margin-top: -10px;
+    padding-left: 20px; 
+}
+
+.opening {
+    margin-top: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    padding-left: 20px;
+}
+
+.open-time {
+    font-size: 12px;
+    margin-top: -10px;
+    padding-left: 20px;
+}
+
+.location {
+    margin-top: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    padding-left: 20px;
+}
+
+.location-name {
+    font-size: 12px;
+    margin-top: -10px;
+    padding-left: 20px;
+}
+
+.border-bottom {
+    border-radius: 10px;
+    margin-left: 10px;
+    width: 200px;
+    background-color: rgb(207, 207, 207);
+    height: 1px;
+}
+
+.get-in-touch {
+    margin-top: 25px;
+    font-size: 35px;
+    font-weight: bold;
+    padding-left: 20px;
+}
+
+.get-in-touch-message {
+    font-size: 13px;
+    margin-top: -20px;
+    padding-left: 20px;
+}
+
+.input-space {
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.name {
+    padding-left: 10px;
+    background-color: rgb(224, 224, 224);
+    border: none;
+    border-radius: 4px;
+    width: 250px;
+    height: 50px;
+    outline: none;
+}
+
+.email-address-space {
+    padding-left: 10px;
+    background-color: rgb(224, 224, 224);
+    border: none;
+    border-radius: 4px;
+    width: 250px;
+    height: 50px;
+    outline: none;
+
+}
+
+.input-space-2 {
+    margin-top: 20px;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-btn {
+    justify-content: center;
+    text-align: center;
+}
+
+textarea {
+    padding: 10px;
+    margin-top: 20px;
+    width: 520px;
+    height: 90px;
+    border-radius: 4px;
+    border: 1px solid rgb(208, 206, 206);
+    outline: none;
+}
+
+.send-btn {
+    border: none;
+    margin-top: 6px;
+    padding: 15px;
+    width: 200px;
+    font-size: 15px;
+    border-radius: 30px;
+    background-color: red;
+    color: white;
+    transition: 0.15s ease-in;
+}
+
+.send-btn:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
